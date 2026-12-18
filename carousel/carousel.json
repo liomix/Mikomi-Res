@@ -1,0 +1,11 @@
+{
+  "carousels": [
+    {
+      "id": "carousel-01",
+      "animeId": "400602",
+      "title": "电锯人",
+      "imageUrl": "https://liomix.github.io/mikomi/carousel/img/1.jpg",
+      "sort": 1
+    }
+  ]
+}
