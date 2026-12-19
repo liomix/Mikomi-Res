@@ -6,6 +6,13 @@
       "title": "电锯人",
       "imageUrl": "https://liomix.github.io/Mikomi-Res/carousel/img/1.jpg",
       "sort": 1
+    },
+    {
+      "id": "carousel-02",
+      "animeId": "55770",
+      "title": "进击的巨人",
+      "imageUrl": "https://liomix.github.io/Mikomi-Res/carousel/img/2.jpg",
+      "sort": 2
     }
   ]
 }
