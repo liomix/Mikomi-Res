@@ -1,0 +1,22 @@
+{
+  "search-hot": [
+    {
+      "id": "jp-01",
+      "category": "jp",
+      "animeId": "470660",
+      "title": "电锯人 蕾塞篇",
+      "coverUrl": "https://liomix.github.io/Mikomi-Res/search-hot/img-jp/jp_01.jpg",
+      "artUrl": "https://liomix.github.io/Mikomi-Res/search-hot/img-jp/jp_01_art.png",
+      "sort": 1
+    },
+    {
+      "id": "cn-01",
+      "category": "cn",
+      "animeId": "700676",
+      "title": "完美世界 第七季",
+      "coverUrl": "https://liomix.github.io/Mikomi-Res/search-hot/img-cn/cn_01.jpg",
+      "artUrl": "https://liomix.github.io/Mikomi-Res/search-hot/img-cn/cn_01_art.png",
+      "sort": 1
+    }
+  ]
+}

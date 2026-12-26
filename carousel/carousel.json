@@ -2,16 +2,16 @@
   "carousels": [
     {
       "id": "carousel-01",
-      "animeId": "400602",
-      "title": "电锯人",
-      "imageUrl": "https://liomix.github.io/Mikomi-Res/carousel/img/1.jpg",
+      "animeId": "616930",
+      "title": "电锯人 第二季",
+      "imageUrl": "https://liomix.github.io/Mikomi-Res/carousel/img/01.jpg",
       "sort": 1
     },
-    {
+   {
       "id": "carousel-02",
       "animeId": "55770",
       "title": "进击的巨人",
-      "imageUrl": "https://liomix.github.io/Mikomi-Res/carousel/img/2.jpg",
+      "imageUrl": "https://liomix.github.io/Mikomi-Res/carousel/img/02.jpg",
       "sort": 2
     }
   ]
